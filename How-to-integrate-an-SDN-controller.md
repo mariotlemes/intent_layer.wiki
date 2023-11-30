@@ -1,6 +1,6 @@
 ## Adding a SDN controller to OSM
 
-In VM with OSM, type the following command. The **--url** options contains the IPv4 address for OSM, and the **--user** and **--password** are the credentials to access.
+In VM with OSM, type the following command. The **--url** options contains the IPv4 address for OSM, and the **--user** and **--password** are the credentials.
 
 ```
 osm sdnc-create --name onos --type onos_vpls --url http://10.158.0.9 --user admin --password admin
