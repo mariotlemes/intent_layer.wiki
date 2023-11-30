@@ -11,3 +11,13 @@ The registered SDN Controllers could be view in Open Source Mano Dashboard (http
 ![SND controller in OSM](https://github.com/mariotlemes/intent_layer/blob/master/fig/snd-controller.png)
 
 ## Associate the SDN controller to a VIM
+
+To associate the SDN controller to a concrete VIM, the VIM must be updated
+
+```
+osm vim-update vim-name --sdn_controller onos
+
+```
+
+[Reference](https://osm.etsi.org/docs/user-guide/latest/04-vim-setup.html#sdn-assist)
+
