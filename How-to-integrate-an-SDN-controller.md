@@ -10,3 +10,4 @@ The registered SDN Controllers could be view in Open Source Mano Dashboard (http
 
 ![SND controller in OSM](https://github.com/mariotlemes/intent_layer/blob/master/fig/snd-controller.png)
 
+## Associate the SDN controller to a VIM
