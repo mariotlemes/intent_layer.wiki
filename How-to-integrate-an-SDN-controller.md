@@ -12,10 +12,10 @@ The registered SDN Controllers could be view in Open Source Mano Dashboard (http
 
 ## Associate the SDN controller to a VIM
 
-To associate the SDN controller to a concrete VIM, the VIM must be updated
+To associate the SDN controller to a concrete VIM, the VIM must be updated. In this case, the name of VIM is openstack.
 
 ```
-osm vim-update vim-name --sdn_controller onos
+osm vim-update openstack --sdn_controller onos
 
 ```
 
