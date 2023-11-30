@@ -1,3 +1,3 @@
-Welcome to the Intent Layer Wii!k
+Welcome to the Intent Layer Wiki!
 
 
