@@ -32,7 +32,7 @@ You will see:
 
 ![onos cli](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-cli.png)
 
-Active apps from ONOS CLI:
+Apps activate from ONOS CLI:
 
 ```
 app activate org.onosproject.drivers.polatis.openflow
