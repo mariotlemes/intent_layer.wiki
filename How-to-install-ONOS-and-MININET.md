@@ -60,7 +60,7 @@ You should see:
 
 ![mininet run](https://github.com/mariotlemes/intent_layer/blob/master/fig/mininet-run.png)
 
-From ONOS UI, you should see the topology created (2 hosts (h1 and h2), one switch s1 and it will connect to the ONOS controller). If hosts invisible in UI, type `h`.
+From ONOS UI, you should see the topology created, i.e., 2 hosts (h1 and h2), one switch s1 and it will connect to the ONOS controller). If hosts invisible in UI, type `h`.
 
 ![onos topology](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-topology.png)
 
