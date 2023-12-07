@@ -56,7 +56,7 @@ In our case, the IP 34.95.230.233 is the public IPv4 address OSM VM. Then, we ty
 sudo mn --controller remote,ip=172.17.0.2 --switch ovs,protocols=OpenFlow13
 ```
 
-![mininet run](https://github.com/mariotlemes/intent_layer/blob/master/fig/mininet.png)
+![mininet run](https://github.com/mariotlemes/intent_layer/blob/master/fig/mininet-run.png)
 
 
 
