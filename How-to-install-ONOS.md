@@ -18,7 +18,7 @@ Ensure that the container is up and running with sudo docker ps:
 
 To access the ONOS UI, first it is necessary open ports in Google Cloud Plataform. Then, create an firewall rule to permit ingress traffic on 8181/TCP.
 
-![firewall rule](https://github.com/mariotlemes/intent_layer/blob/master/fig/firewall-8181.png)
+![firewall rule](https://github.com/mariotlemes/intent_layer/blob/master/fig/firewall.png)
 
 
 
