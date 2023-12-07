@@ -35,9 +35,13 @@ You will see:
 Active apps from ONOS CLI:
 
 ```
+app activate org.onosproject.drivers.polatis.openflow
 app activate org.onosproject.pipelines.basic
 app activate org.onosproject.fwd
 app activate org.onosproject.openflow
+app activate org.onosproject.openflow-message
+app activate org.onosproject.ofagent
+app activate org.onosproject.workflow.ofoverlay
 ```
 
 The output:
