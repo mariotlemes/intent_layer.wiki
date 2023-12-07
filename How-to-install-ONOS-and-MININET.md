@@ -55,7 +55,25 @@ In our case, the IP 34.95.230.233 is the public IPv4 address OSM VM. Then, we ty
 
 ![Onos ui](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-ui.png)
 
-## Run Mininet and PingAll
+
+## Install Mininet
+```
+git clone https://github.com/mininet/mininet
+
+```
+
+```
+cd mininet
+git checkout -b mininet-2.3.0 2.3.0  # or whatever version you wish to install
+cd ..
+```
+
+```
+mininet/util/install.sh -nfv #-nfv: install Mininet, the OpenFlow reference switch, and Open vSwitch
+```
+
+
+### Run Mininet and PingAll
 ```
 sudo mn --controller remote,ip=172.17.0.2 --switch ovs,protocols=OpenFlow13
 ```
