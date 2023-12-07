@@ -21,6 +21,11 @@ To access the ONOS UI, first it is necessary open ports in Google Cloud Platafor
 ![firewall rule](https://github.com/mariotlemes/intent_layer/blob/master/fig/firewall.png)
 
 
+In our case, the IP 34.95.230.233 is the public IPv4 address OSM VM. Then, we type http://34.95.230.233:8181/onos/ui. From there we will log in to the system, the default username is `onos` and the password is `rocks`.
+
+![Onos ui](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-ui.png)
+
+
 
 
 
