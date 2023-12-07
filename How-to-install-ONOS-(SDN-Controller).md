@@ -1,0 +1,19 @@
+## Install ONOS controller inside OSM VM.
+
+Download the onos image
+
+```
+sudo docker pull onosproject/onos
+```
+
+Run a single instace of ONOS
+
+```
+sudo docker run -t -d -p 8181:8181 -p 8101:8101 -p 5005:5005 -p 830:830 --name onos onosproject/onos
+```
+
+Ensure that the container is up and running with sudo docker ps:
+
+
+
+
