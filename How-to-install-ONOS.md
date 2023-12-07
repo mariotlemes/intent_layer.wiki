@@ -20,6 +20,32 @@ To access the ONOS UI, first it is necessary open ports in Google Cloud Platafor
 
 ![firewall rule](https://github.com/mariotlemes/intent_layer/blob/master/fig/firewall.png)
 
+## Configure ONOS from CLI
+
+Connect with ssh to onos instance. The password is `karaf`:
+
+```
+ssh -p 8101 karaf@172.17.0.1
+```
+
+You will see:
+
+![onos cli](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-cli.png)
+
+Active apps from ONOS CLI:
+
+```
+app activate org.onosproject.pipelines.basic
+app activate org.onosproject.fwd
+app activate org.onosproject.openflow
+```
+
+The output:
+
+![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/apps.png)
+
+
+## Access ONOS UI
 
 In our case, the IP 34.95.230.233 is the public IPv4 address OSM VM. Then, we type http://34.95.230.233:8181/onos/ui. From there we will log in to the system, the default username is `onos` and the password is `rocks`.
 
