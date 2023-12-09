@@ -7,6 +7,7 @@ RECOMMENDED: `4 CPUs`, `16 GB` `RAM`, `80GB` `disk` and a single interface with 
 We created a similar Virtual Machine in Google Cloud Plataform. Details can be found [here](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure#create-the-vms).
 
 ### Starting OpenStack VM
+
 On google shell, type:
 
 ```
@@ -19,6 +20,7 @@ On google shell, type:
 
 ```
 gcloud compute ssh --zone "southamerica-east1-b" "openstack" --project "intent-layer"
+```
 
 ### Installing
 
