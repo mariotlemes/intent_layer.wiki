@@ -1,3 +1,5 @@
+In this PoC, we build a infrastructure based on Google Cloud Plataform (GCP).
+
 ## Prerequisites
 
 - [`gcloud`](https://cloud.google.com/sdk/docs/install?hl=pt-br#installation_instructions) on your system.
