@@ -1,4 +1,4 @@
-In this PoC, we build a infrastructure based on Google Cloud Plataform (GCP).
+We built a infrastructure based on Google Cloud Plataform (GCP).
 
 ## Prerequisites
 
