@@ -13,7 +13,7 @@
 
 #### Integrations
 * **(6)** [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/Integrate-OSM-and-Openstack)
-* **(7)** [Integrate ONOS and OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-ONOS-and-OSM)
+* **(7)** [Integrate OSM and ONOS](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-OSM-and-ONOS)
 
 ###  **`Intent Layer`**
 * **(1)** [Architecture](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#architecture)
