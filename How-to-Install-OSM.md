@@ -27,6 +27,6 @@ chmod +x install_osm.sh
 ./install_osm.sh
 ```
 
-### Accessing the `OSM VM` GUI.
+### Accessing the `OSM` GUI.
 
 
