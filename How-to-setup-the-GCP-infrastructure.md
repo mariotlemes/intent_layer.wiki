@@ -13,5 +13,5 @@ After install gcloud, type:
 
 You should see:
 
-[gcloud init](!https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-init.png)
+![gcloud init](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-init.png)
 
