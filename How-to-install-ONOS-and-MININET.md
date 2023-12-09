@@ -24,7 +24,7 @@ Connect with `SSH` to `ONOS` instance.
 ssh -p 8101 karaf@172.17.0.1
 ```
 > **Note:**
-The default password is `karaf`:
+The default password is `karaf`.
 
 You will see:
 
