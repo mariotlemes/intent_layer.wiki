@@ -12,12 +12,12 @@ On google shell, type:
 gcloud compute instances start osm
 ```
 
-### SSH to OSM VM
+### Connect to OSM using SSH 
 On google shell, type:
 ```
 gcloud compute ssh --zone "southamerica-east1-b" "osm" --project "intent-layer"
 ```
-### Installing
+### Installing OSM
 
 On `OSM machine`, type:
 
@@ -28,6 +28,5 @@ chmod +x install_osm.sh
 ```
 
 ### Accessing the OSM GUI.
-
 
 
