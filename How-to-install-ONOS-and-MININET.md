@@ -74,7 +74,7 @@ mininet/util/install.sh -nfv #-nfv: install Mininet, the OpenFlow reference swit
 ```
 
 
-#### Run `Mininet` and `PingAll`
+### Run `Mininet` and `PingAll`
 ```
 sudo mn --controller remote,ip=172.17.0.2 --switch ovs,protocols=OpenFlow13
 ```
