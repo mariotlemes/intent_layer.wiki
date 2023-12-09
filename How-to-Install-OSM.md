@@ -17,7 +17,7 @@ On google shell, type:
 ```
 gcloud compute ssh --zone "southamerica-east1-b" "osm" --project "intent-layer"
 ```
-### Installing OSM
+### Installing `OSM`
 
 On `OSM machine`, type:
 
