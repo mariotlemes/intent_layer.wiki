@@ -5,7 +5,7 @@
 
 ### Installing
 
-On Virtual Machine, type:
+On `OSM machine`, type:
 
 ```
 wget https://osm-download.etsi.org/ftp/osm-14.0-fourteen/install_osm.sh
