@@ -15,6 +15,6 @@ You should see:
 
 ![gcloud init](https://github.com/mariotlemes/intent_layer/blob/master/fig/google-cloud-init.png)
 
-Create a new configuration and log in with your account. As shown in figure below, ìntent.mario@gmail.com` was used to log in gcloud, and then we create a new `intent-layer` project
+Create a new configuration and log in with your account. As shown in figure below, `intent.mario@gmail.com` was used to log in gcloud, and then we create a new `intent-layer` project
 
 ![gcloud new project](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-new-project.png)
