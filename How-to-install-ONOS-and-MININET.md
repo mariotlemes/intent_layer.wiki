@@ -47,7 +47,7 @@ The output:
 ![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/apps.png)
 
 
-## Access `ONOS UI`
+### Access `ONOS UI`
 
 In our case, `34.95.230.233` is the `public IPv4` address `OSM VM`. Then, we visit http://34.95.230.233:8181/onos/ui. 
 
@@ -57,7 +57,7 @@ In our case, `34.95.230.233` is the `public IPv4` address `OSM VM`. Then, we vis
 > **Note**: the default username is `onos` and the password is `rocks`.
 
 
-## Install `Mininet`
+### Install `Mininet`
 ```
 git clone https://github.com/mininet/mininet
 
@@ -74,7 +74,7 @@ mininet/util/install.sh -nfv #-nfv: install Mininet, the OpenFlow reference swit
 ```
 
 
-### Run `Mininet` and `PingAll`
+#### Run `Mininet` and `PingAll`
 ```
 sudo mn --controller remote,ip=172.17.0.2 --switch ovs,protocols=OpenFlow13
 ```
