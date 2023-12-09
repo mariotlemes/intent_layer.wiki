@@ -41,7 +41,7 @@ SERVICE_PASSWORD=$ADMIN_PASSWORD
 > **Note**:
 The sample local.conf file should be under the samples directory in the devstack repository.
 
-### Start the install
+#### Start the install
 ```
 ./stack.sh
 ````
