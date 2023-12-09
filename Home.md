@@ -1,4 +1,4 @@
-### Welcome to the [Intent Layer](https://github.com/mariotlemes/intent_layer) Wiki! 
+## Welcome to the [Intent Layer](https://github.com/mariotlemes/intent_layer) Wiki! 
 
 ### `Set-up`
 
