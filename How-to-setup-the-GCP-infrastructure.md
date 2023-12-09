@@ -2,7 +2,7 @@ We built a infrastructure based on Google Cloud Plataform (GCP).
 
 ## Prerequisites
 
-- [gcloud](https://cloud.google.com/sdk/docs/install?hl=pt-br#installation_instructions).
+- [gcloud](https://cloud.google.com/sdk/docs/install?hl=pt-br#installation_instructions)
 - python3
 
 ## How to setup
