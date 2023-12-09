@@ -16,7 +16,7 @@ sudo useradd -s /bin/bash -d /opt/stack -m stack
 sudo chmod +x /opt/stack
 ```
 
-### Ensure the correct privileges
+#### Ensure the correct privileges
 
 ```
 echo "stack ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/stack
