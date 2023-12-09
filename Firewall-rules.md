@@ -1,4 +1,5 @@
-1 - Permit external access to ONOS docker instance
+To access the ONOS UI, first it is necessary open ports in Google Cloud Plataform. Then, to create a `allow-onos` firewall rule to permit `ingress` traffic (source: `0.0.0.0/0`) on `8181/TCP`, type on google cloud shell:
+
 ```
 gcloud compute firewall-rules create allow-onos \
     --action=allow \
@@ -8,3 +9,7 @@ gcloud compute firewall-rules create allow-onos \
     --description="Allow incoming traffic on specific port(s) for ONOS controller” \
     --rules=tcp:8181
 ```
+
+The output on Google Cloud console:
+
+![firewall rule](https://github.com/mariotlemes/intent_layer/blob/master/fig/firewall.png)
