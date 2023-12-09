@@ -6,6 +6,26 @@
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/POC-basic.png)
 
+
+   ```mermaid
+   sequenceDiagram
+       participant Vertical
+       participant Intent Engine
+       participant Intent Translator
+       participant OSM
+       participant OpenStack
+       participant VMs
+       Vertical->>Intent Engine: **2)** parse intent
+       Intent Engine->>Intent Translator: **3)** transform intent to NILE
+       Intent Translator->>OSM: **4)** Mapping in suitable format, e.g., VNFDs and NSDs
+       OSM->>OpenStack: **5)** Upload images and creates network
+       OpenStack->>VMs: **6)** Create instances
+
+
+
+     
+   ```
+
 ## Features description
 All features are described [here](https://github.com/mariotlemes/intent_layer/blob/master/CHANGELOG.MD).
 
