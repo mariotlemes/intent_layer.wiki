@@ -18,3 +18,8 @@ You should see:
 Create a new configuration and log in with your account. As shown in figure below, `intent.mario@gmail.com` was used to log in gcloud, and then we create a new `intent-layer` project
 
 ![gcloud new project](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-new-project.png)
+
+Access the [Google Cloud Shell](https://console.cloud.google.com/) and click on terminal icon, as shown in figure:
+
+![gcloud shell](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-shell.png) 
+
