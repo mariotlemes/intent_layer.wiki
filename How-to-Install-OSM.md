@@ -5,6 +5,18 @@
 > **Note**:
 We created a similar Virtual Machine in Google Cloud Plataform. Details can be found [here](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure#create-the-vms).
 
+### Starting OSM VM
+On google shell, type:
+
+```
+gcloud compute instances start osm
+```
+
+### SSH to OSM VM
+On google shell, type:
+```
+gcloud compute ssh --zone "southamerica-east1-b" "osm" --project "intent-layer"
+```
 ### Installing
 
 On `OSM machine`, type:
@@ -16,4 +28,6 @@ chmod +x install_osm.sh
 ```
 
 ### Accessing the OSM GUI.
+
+
 
