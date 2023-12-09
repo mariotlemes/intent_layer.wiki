@@ -1,8 +1,9 @@
 We used [DevStack](https://docs.openstack.org/devstack/latest/) to quickly bring up a complete OpenStack environment.
 
 ### Prerequisites
-RECOMMENDED: 4 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access.
-We created a similar Virtual Machine in Google Cloud Plataform. Details can be found [here](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure#create-the-vms).
+RECOMMENDED: `4 CPUs`, `16 GB` `RAM`, `80GB` `disk` and a single interface with Internet access. We created a similar Virtual Machine in Google Cloud Plataform. Details can be found [here](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure#create-the-vms).
+
+## Installing
 
 ### Add stack user
 ```
@@ -22,4 +23,27 @@ echo "stack ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/stack
 sudo -u stack -i
 ```
 
+### Download DevStack
+```
+git clone https://opendev.org/openstack/devstack
+cd devstack
+````
 
+### Create a local.conf 
+```
+[[local|localrc]]
+ADMIN_PASSWORD=secret
+DATABASE_PASSWORD=$ADMIN_PASSWORD
+RABBIT_PASSWORD=$ADMIN_PASSWORD
+SERVICE_PASSWORD=$ADMIN_PASSWORD
+```
+
+> **Note**:
+The sample local.conf file should be under the samples directory in the devstack repository.
+
+## Start the install
+```
+./stack.sh
+````
+> **Warning**:
+The process 15 - 30 minutes, largely depending on the speed of your internet connection. Many git trees and packages will be installed during this process.
