@@ -2,7 +2,7 @@
 
 ### `Set-up`
 
-* **(1)** [Set up the infrastructure](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-ONOS-and-MININET)
+* **(1)** [Set up the infrastructure](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * **(2)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
 * **(3)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
 * **(4)** [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/Integrate-OSM-and-Openstack)
