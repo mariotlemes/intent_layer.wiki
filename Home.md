@@ -1,6 +1,6 @@
 ## Welcome to the [Intent Layer](https://github.com/mariotlemes/intent_layer) Wiki! 
 
-### `Set-up`
+### `Getting-started`
 
 * **(1)** [Set up the infrastructure](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * **(2)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
