@@ -3,7 +3,7 @@
 - RECOMMENDED: 4 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access.
 - We created a similar Virtual Machine in Google Cloud Plataform. Details can be found [here](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure#create-the-vms).
 
-### How to install
+### Installing
 
 On Virtual Machine, type:
 
@@ -13,5 +13,5 @@ chmod +x install_osm.sh
 ./install_osm.sh
 ```
 
-### Access the OSM GUI.
+### Accessing the OSM GUI.
 
