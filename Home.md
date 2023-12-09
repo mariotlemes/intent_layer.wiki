@@ -2,12 +2,18 @@
 
 ### `Getting started`
 
+#### Machine instantiation
 * **(1)** [Set up the infrastructure](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
-* **(2)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
-* **(3)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
-* **(4)** [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/Integrate-OSM-and-Openstack)
+* **(2)** [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
+
+#### Open Source tools
+* **(3)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
+* **(4)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
 * **(5)** [Install ONOS and Mininet](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-ONOS-and-MININET)
-* **(6)** [Integrate ONOS and OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-ONOS-and-OSM)
+
+#### Integrations
+* **(6)** [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/Integrate-OSM-and-Openstack)
+* **(7)** [Integrate ONOS and OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-ONOS-and-OSM)
 
 ###  **`Intent Layer`**
 * **(1)** [Architecture](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#architecture)
