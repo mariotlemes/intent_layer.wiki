@@ -16,6 +16,7 @@ gcloud compute instances start openstack
 ### Connect to OpenStack VM using SSH
 
 On google shell, type:
+
 ```
 gcloud compute ssh --zone "southamerica-east1-b" "openstack" --project "intent-layer"
 
