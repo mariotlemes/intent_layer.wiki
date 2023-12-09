@@ -6,7 +6,7 @@
 * **(1)** [Set up the infrastructure](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * **(2)** [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
 
-#### Open Source tools
+#### Open Source tools: OSM, OpenStack, ONOS and Mininet
 * **(3)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
 * **(4)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
 * **(5)** [Install ONOS and Mininet](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-ONOS-and-MININET)
