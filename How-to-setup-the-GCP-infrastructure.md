@@ -21,7 +21,7 @@ Create a new configuration and log in with your account. As shown in figure belo
 
 ![gcloud new project](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-new-project.png)
 
-## Set up the default project using Google Shell
+### Set up the default project using Google Shell
 Access the [Google Cloud Shell](https://console.cloud.google.com/) and click on terminal icon, as shown in figure:
 
 ![gcloud shell](https://github.com/mariotlemes/intent_layer/blob/master/fig/gcloud-shell.png) 
@@ -30,8 +30,9 @@ On gcloud shell, type:
 
 ```
 gcloud config set project intent-layer
+```
 
-## Create the VMs
+### Create the VMs
 
 To create an Open Source Mano (OSM) Virtual Machine, type:
 
