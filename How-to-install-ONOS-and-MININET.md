@@ -47,9 +47,12 @@ The output:
 
 ## Access ONOS UI
 
-In our case, `34.95.230.233` is the `public IPv4` address `OSM VM`. Then, we type http://34.95.230.233:8181/onos/ui. From there we will log in > Note: the default username is `onos` and the password is `rocks`.
+In our case, `34.95.230.233` is the `public IPv4` address `OSM VM`. Then, we type http://34.95.230.233:8181/onos/ui. From there we will log in 
 
 ![Onos ui](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-ui.png)
+
+>
+> **Note**: the default username is `onos` and the password is `rocks`.
 
 
 ## Install Mininet
