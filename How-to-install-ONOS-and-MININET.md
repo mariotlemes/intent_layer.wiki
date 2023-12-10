@@ -60,7 +60,6 @@ In our case, `34.95.230.233` is the `public IPv4` address `OSM VM`. Then, we vis
 ### Install `Mininet`
 ```
 git clone https://github.com/mininet/mininet
-
 ```
 
 ```
@@ -75,6 +74,7 @@ mininet/util/install.sh -nfv #-nfv: install Mininet, the OpenFlow reference swit
 
 
 ### Run `Mininet` and `PingAll`
+
 ```
 sudo mn --controller remote,ip=172.17.0.2 --switch ovs,protocols=OpenFlow13
 ```
