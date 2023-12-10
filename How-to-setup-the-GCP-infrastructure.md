@@ -1,4 +1,4 @@
-We built a infrastructure based on Google Cloud Plataform (GCP).
+We built an infrastructure based on Google Cloud Plataform (GCP).
 
 ## Prerequisites
 
@@ -50,7 +50,7 @@ The output:
 
 ![osm vm](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-vm.png)
 
-Obs: you can personalize the zone to one closest to your location. In my case, i set `southamerica-east1-b`zone and `e2-standard-4` which provides an machine with `4vCPU` with `16GB of RAM`. The `--create-disk` options creates a `80GB` hard disk with `Ubuntu 22.04 - Jammy`.
+Obs: you can personalize the zone to one closest to your location. In my case, i set `southamerica-east1-b`zone and `e2-standard-4` which provides an machine with `4vCPU` with `16GB of RAM`. The `--create-disk` options create a `80GB` hard disk with `Ubuntu 22.04 - Jammy`.
 
 To create an OpenStack Virtual Machine, type:
 
