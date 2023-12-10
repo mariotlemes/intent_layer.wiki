@@ -1,5 +1,9 @@
 We built an infrastructure based on Google Cloud Plataform (GCP).
 
+> Note:
+If you are not going to use GCP as infrastructure, you can go directly to [section 2]().
+
+
 ## Prerequisites
 
 - [gcloud](https://cloud.google.com/sdk/docs/install?hl=pt-br#installation_instructions)
