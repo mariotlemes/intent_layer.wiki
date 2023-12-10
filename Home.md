@@ -3,7 +3,7 @@
 ### `Getting started`
 
 #### Section 1 - Infrastructure ([Google Cloud Plataform](https://cloud.google.com/?hl=pt-BR))
-* **(1)** [Set up the VMs](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
+* **(1)**  [Set up the VMs](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * **(2)** [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
 
 #### Section 2 - Open-source tools: [OSM](https://osm.etsi.org/), [OpenStack](https://www.openstack.org/), [ONOS](https://opennetworking.org/onos/) and [Mininet](https://mininet.org/)
