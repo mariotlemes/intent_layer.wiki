@@ -53,9 +53,10 @@ gcloud compute instances create onos \
     --tags=http-server,https-server \ 
     --create-disk=auto-delete=yes,boot=yes,device-name=onos,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
     --no-shielded-secure-boot \
-    --shielded-vtpm \ 
+    --shielded-vtpm \
     --shielded-integrity-monitoring \
-    --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any \
+    --labels=goog-ec-src=vm_add-gcloud \
+    --reservation-affinity=any
 ```
 
 The output:
