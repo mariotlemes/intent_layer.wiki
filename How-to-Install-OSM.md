@@ -29,4 +29,10 @@ chmod +x install_osm.sh
 
 ### Accessing the `OSM` GUI.
 
+To access OSM dashboard, use the OSM public IPv4 address. 
+
+![OSM UI](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-dashboard.png)
+
+>Note: The default credentials are admin/admin
+
 
