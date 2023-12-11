@@ -60,8 +60,8 @@ If success, we should see the VMs running in google cloud console:
 ![vms running](https://github.com/mariotlemes/intent_layer/blob/master/fig/vms-running.png)
 
 > **Final notes**:
-- `10.158.0.2` is the IPv4 address `OSM VM`. Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
-- `10.158.0.3` is the IPv4 address `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
+- `10.158.0.2` is the internal IPv4 address `OSM VM`. Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
+- `10.158.0.3` is the internal IPv4 address `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
 
 
 
