@@ -48,7 +48,11 @@ gcloud compute instances create osm \
     --zone southamerica-east1-b
     --machine-type e2-standard-4 \
     --disk name=hdd,size=80GB,device-name=hdd \
+    --image-project projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201 \
     --image ubuntu-2204-jammy-v20231201 \
+    --tags=http-server,https-server \
+    --create-disk=auto-delete=yes,boot=yes,device-name=onos,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
+
 ```
 
 The output:
