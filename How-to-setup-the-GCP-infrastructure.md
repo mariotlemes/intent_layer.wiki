@@ -64,7 +64,7 @@ gcloud compute instances create openstack \
     --project=intent-layer \
     --zone southamerica-east1-b
     --machine-type n1-standard-4 \
-     --create-disk=auto-delete=yes,boot=yes,device-name=osm,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231022,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
+    --create-disk=auto-delete=yes,boot=yes,device-name=osm,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231022,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
 
 ```
 
