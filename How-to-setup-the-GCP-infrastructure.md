@@ -60,8 +60,9 @@ If success, we should see the VMs running in google cloud console:
 ![vms running](https://github.com/mariotlemes/intent_layer/blob/master/fig/vms-running.png)
 
 > **Final notes**:
-- `10.158.0.2` is the private IPv4 address `OSM VM`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
-- `10.158.0.3` is the private IPv4 address `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
+- `10.158.0.2` and `34.151.241.22` are the private/public IPv4 address of `OSM VM`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
+- `10.158.0.3` and `35.247.229.184` are the private/public IPv4 address of `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
+- The public and private addresses of VMs may be different depending on the VM creation zone. You should be able to identify these addresses in the Google Cloud Console.
 
 
 
