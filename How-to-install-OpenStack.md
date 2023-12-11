@@ -75,7 +75,7 @@ Go to dashboard, and download the OpenStack RC File.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-rcfile.png)
 
-Create a new RC file and copy the content. Then, create a new file and paste the content.
+Create a new RC file and copy the content. Then, create a new file and paste the content. Finally, source the file to export environment variables.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/admin-rc.png)
 
