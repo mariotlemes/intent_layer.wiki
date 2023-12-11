@@ -47,7 +47,7 @@ gcloud compute instances create osm \
     --project=intent-layer \
     --zone southamerica-east1-b
     --machine-type e2-standard-4 \
-     --disk name=hdd,size=80GB,device-name=hdd \
+    --disk name=hdd,size=80GB,device-name=hdd \
     --image ubuntu-2204-jammy-v20231201 \
 ```
 
