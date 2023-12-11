@@ -38,7 +38,7 @@ On gcloud shell, type:
 gcloud config set project intent-layer
 ```
 
-### Create the Virtual Machines (VMs)
+### Create Virtual Machines (VMs)
 
 To create an `Open Source Mano (OSM) VM`, type:
 
