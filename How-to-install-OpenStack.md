@@ -68,7 +68,7 @@ The sample local.conf file should be under the samples directory in the devstack
 > **Warning**:
 The process 15 - 30 minutes, largely depending on the speed of your internet connection. Many git trees and packages will be installed during this process.
 
-### Accessing the `OpenStack GUI (a.k.a Horizon)`.
+### Accessing the `OpenStack GUI (a.k.a Horizon)`
 
 ### Configuring Openstack - RC file
 Go to dashboard, and download the OpenStack RC File.
