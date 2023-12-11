@@ -53,6 +53,7 @@ To create an OpenStack Virtual Machine, type:
 ```
 gcloud compute instances create openstack --project=intent-layer --zone=southamerica-east1-b --machine-type=custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=164765573875-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=openstack,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
 ```
+>Note: you can personalize the zone to one closest to your location. In my case, i set `southamerica-east1-b`zone and a custom  machine `e2-standard-4` which provides `4vCPU` and `16GB of RAM`. The `--create-disk` options create a `80GB` disk with OS `Ubuntu 22.04 - Jammy`. It is important to create these VM in same zone of OSM VM.
 
 If success, we should see the VMs running in google cloud console:
 
