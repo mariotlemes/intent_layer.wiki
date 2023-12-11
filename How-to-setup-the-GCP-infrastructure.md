@@ -51,11 +51,7 @@ gcloud compute instances create onos --project=intent-layer --zone=southamerica-
 To create an OpenStack Virtual Machine, type:
 
 ```
-gcloud compute instances create openstack \
-    --project=intent-layer \
-    --zone southamerica-east1-b
-    --machine-type n1-standard-4 \
-    --create-disk=auto-delete=yes,boot=yes,device-name=osm,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231022,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
+gcloud compute instances create openstack --project=intent-layer --zone=southamerica-east1-b --machine-type=custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=openstack,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
 
 ```
 
