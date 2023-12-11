@@ -47,6 +47,7 @@ gcloud compute instances create osm \
     --project=intent-layer \
     --zone southamerica-east1-b
     --machine-type e2-standard-4 \
+    --image-family ubuntu-2204-lts \
     --image-project ubuntu-os-cloud \
     --image ubuntu-2204-jammy-v20231201 \
     --tags=http-server,https-server \
