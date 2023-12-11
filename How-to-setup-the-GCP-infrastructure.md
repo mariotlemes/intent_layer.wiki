@@ -45,7 +45,7 @@ To create an Open Source Mano (OSM) Virtual Machine, type:
 ```
 gcloud compute instances create onos 
     --project=intent-layer \
-    --zone=southamerica-east1-b \ 
+    --zone=southamerica-east1-b \
     --machine-type=e2-custom-4-16384 \
     --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default \
     --maintenance-policy=MIGRATE \
