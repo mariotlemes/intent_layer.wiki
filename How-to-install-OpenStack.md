@@ -69,3 +69,21 @@ The sample local.conf file should be under the samples directory in the devstack
 The process 15 - 30 minutes, largely depending on the speed of your internet connection. Many git trees and packages will be installed during this process.
 
 ### Accessing the `OpenStack GUI`.
+
+### Configuring Openstack - RC file
+Go to dashboard, and download the OpenStack RC File.
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-rcfile.png)
+
+Create a new RC file and copy the content. Then, create a new file and paste the content.
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/admin-rc.png)
+
+Now, you can use `openstack commands` from `terminal`.
+
+
+
+
+
+
+
