@@ -47,7 +47,8 @@ gcloud compute instances create osm \
     --project=intent-layer \
     --zone southamerica-east1-b
     --machine-type e2-standard-4 \
-     --create-disk=auto-delete=yes,boot=yes,device-name=osm,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231022,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced \
+     --disk name=hdd,size=80GB,device-name=hdd \
+    --image ubuntu-2204-jammy-v20231201 \
 ```
 
 The output:
