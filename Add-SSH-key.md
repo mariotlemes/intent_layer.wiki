@@ -22,3 +22,12 @@ Go to GCP console. In menu bar, search `configuration` and `metadata`. Go to `SS
 The output:
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-key.png)
+
+### Access `VM` using `SSH`
+To perform `SSH` to `VM`, use the `public IPv4 address` and type:
+
+```
+sudo ssh -i ~/.ssh/gcp-keys mariotl@35.198.7.87
+```
+>Note: `gcp-keys` is a private SSH key. `mariotl` is the user and `35.198.7.87` is the public IPv4 address. 
+Adjust the data according to your needs.
