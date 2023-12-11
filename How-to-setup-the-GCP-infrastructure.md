@@ -43,7 +43,7 @@ gcloud config set project intent-layer
 To create an Open Source Mano (OSM) Virtual Machine, type:
 
 ```
-gcloud compute instances create onos 
+gcloud compute instances create onos \
     --project=intent-layer \
     --zone=southamerica-east1-b \
     --machine-type=e2-custom-4-16384 \
