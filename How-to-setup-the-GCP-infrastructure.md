@@ -57,11 +57,11 @@ gcloud compute instances create openstack --project=intent-layer --zone=southame
 
 If success, we should see the VMs running in google cloud console:
 
-![vms running](https://github.com/mariotlemes/intent_layer/blob/master/fig/vms-running.png)
+![vms instances](https://github.com/mariotlemes/intent_layer/blob/master/fig/vm-instances.png)
 
 > **Final notes**:
-- `10.158.0.2` and `34.151.241.22` are the private/public IPv4 address of `OSM VM`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
-- `10.158.0.3` and `35.247.229.184` are the private/public IPv4 address of `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
+- `10.158.0.2` and `35.198.11.241` are the private/public IPv4 address of `OSM VM`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
+- `10.158.0.4` and `34.151.218.150` are the private/public IPv4 address of `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
 - The public and private addresses of VMs are based-zone. You should be able to identify these addresses in the Google Cloud Console.
 
 
