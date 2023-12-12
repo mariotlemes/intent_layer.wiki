@@ -21,7 +21,7 @@ Go to GCP console. In menu bar, search `configuration` and `metadata`. Go to `SS
 
 The output:
 
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-key.png)
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-keys.png)
 
 ### Access `VM` using `SSH`
 To perform `SSH` to `VM`, use the `public IPv4 address` and type:
