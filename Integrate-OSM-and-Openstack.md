@@ -10,9 +10,9 @@ osm vim-create --name openstack-site --user admin --password admin \
 
 In Open Source Mano GUI, you see the new configured VIM:
 
-!()[https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim1.png]
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim1.png)
 
-!()[https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim2.png]
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim2.png)
 
 
 
