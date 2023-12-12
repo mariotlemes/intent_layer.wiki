@@ -43,7 +43,7 @@ gcloud config set project intent-layer
 To create an `Open Source Mano (OSM) VM`, type:
 
 ```
-gcloud compute instances create onos --project=intent-layer --zone=southamerica-east1-b --machine-type=e2-custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=776464992504-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=onos,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
+gcloud compute instances create onos-vm --project=intent-layer --zone=southamerica-east1-b --machine-type=e2-custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=776464992504-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=onos,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
 ```
 
 >Note: you can personalize the zone to one closest to your location. In my case, i set `southamerica-east1-b`zone and a custom  machine `e2-standard-4` which provides `4vCPU` and `16GB of RAM`. The `--create-disk` options create a `80GB` disk with OS `Ubuntu 22.04 - Jammy`.
@@ -51,18 +51,18 @@ gcloud compute instances create onos --project=intent-layer --zone=southamerica-
 To create an `OpenStack VM`, type:
 
 ```
-gcloud compute instances create openstack --project=intent-layer --zone=southamerica-east1-b --machine-type=custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=776464992504-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=openstack,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
+gcloud compute instances create openstack-vm --project=intent-layer --zone=southamerica-east1-b --machine-type=custom-4-16384 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=776464992504-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=openstack,image=projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20231201,mode=rw,size=80,type=projects/intent-layer/zones/southamerica-east1-b/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
 ```
 >Note: you can personalize the zone to one closest to your location. In my case, i set `southamerica-east1-b`zone and a custom  machine `e2-standard-4` which provides `4vCPU` and `16GB of RAM`. The `--create-disk` options create a `80GB` disk with OS `Ubuntu 22.04 - Jammy`. It is important to create these VM in same zone of OSM VM.
 
 If success, we should see the VMs running in google cloud console:
 
-![vms instances](https://github.com/mariotlemes/intent_layer/blob/master/fig/vm-instances.png)
+![vms instances](https://github.com/mariotlemes/intent_layer/blob/master/fig/vm-final-running.png)
 
 > **Final notes**:
-- `10.158.0.2` and `35.198.11.241` are the private/public IPv4 address of `OSM VM`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
-- `10.158.0.4` and `34.151.218.150` are the private/public IPv4 address of `OpenStack VM`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
-- The public and private addresses of VMs are based-zone. You should be able to identify these addresses in the Google Cloud Console.
+- `10.158.0.9` and `35.198.16.184` are the private/public IPv4 address of `osm-vm`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
+- `10.158.0.20` and `35.198.7.87` are the private/public IPv4 address of `openstack-vm`. Now, you can go to [OpenStack installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
+- The public and private addresses of VMs are based-zone and can change. You should be able to identify these addresses in the Google Cloud Console.
 
 
 
