@@ -81,6 +81,12 @@ Create a new RC file and copy the content. Then, create a new file and paste the
 
 Now, you can use `openstack commands` from `terminal`.
 
+### To permit traffic to OpenStack VMs instances
+
+In dashboard, go to `Project -> Network -> Security Groups`. Click em `Manage Rules`and `add rule`. In this case, we add two new rules to permit `ICMP` and `SSH`to VM instances.
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/security-groups.png)
+
 
 
 
