@@ -12,6 +12,8 @@ In Open Source Mano GUI, you see the new configured VIM:
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim1.png)
 
+To see details, click in `i button`:
+
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/add-vim2.png)
 
 
