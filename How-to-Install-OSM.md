@@ -19,13 +19,24 @@ gcloud compute ssh --zone "southamerica-east1-b" "osm" --project "intent-layer"
 ```
 ### Installing `OSM`
 
-On `OSM machine`, type:
+On `OSM machine` to install `Release 14`, type:
 
 ```
-wget https://osm-download.etsi.org/ftp/osm-14.0-fourteen/install_osm.sh
+wget http://osm-download.etsi.org/ftp/osm-14.0-fourteen/install_osm.sh
 chmod +x install_osm.sh
-./install_osm.sh
+./install_osm.sh -R ReleaseFOURTEEN-daily -t releasefourteen-daily -r testing -y
 ```
+
+### Verify the installation
+
+Type to get all nodes:
+
+```
+kubectl get all -n osm
+````
+You should see:
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/kubectl.png)
 
 ### Accessing the `OSM` GUI.
 
