@@ -1,6 +1,6 @@
 ## Adding VIM through OSM client
 
-In OSM VM, type:
+In `OSM VM`, type:
 
 ```
 osm vim-create --name openstack-site --user admin --password admin \
