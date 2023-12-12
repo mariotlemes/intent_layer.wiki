@@ -1,6 +1,6 @@
 ## Adding a SDN controller to OSM
 
-In VM with OSM, type the following command. The **--url** options contains the IPv4 address for OSM, and the **--user** and **--password** are the credentials.
+In `OSM VM`, type the following command. The **--url** options contains the IPv4 address for OSM, and the **--user** and **--password** are the credentials.
 
 ```
 osm sdnc-create --name onos --type onos_vpls --url http://10.158.0.9 --user admin --password admin
@@ -12,10 +12,10 @@ The registered SDN Controllers could be view in Open Source Mano Dashboard (http
 
 ## Associate the SDN controller to a VIM
 
-To associate the SDN controller to a concrete VIM, the VIM must be updated. In this case, the name of VIM is openstack.
+To associate `ONOS SDN controller` to `VIM`:
 
 ```
-osm vim-update openstack --sdn_controller onos
+osm vim-update openstack-site --sdn_controller onos
 
 ```
 
