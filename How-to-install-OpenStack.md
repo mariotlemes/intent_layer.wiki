@@ -52,14 +52,14 @@ cd devstack
 #### Create a local.conf 
 ```
 [[local|localrc]]
-ADMIN_PASSWORD=secret
+ADMIN_PASSWORD=admin
 DATABASE_PASSWORD=$ADMIN_PASSWORD
 RABBIT_PASSWORD=$ADMIN_PASSWORD
 SERVICE_PASSWORD=$ADMIN_PASSWORD
 ```
 
 > **Note**:
-The sample local.conf file should be under the samples directory in the devstack repository. Replace `secret` to a strong admin password.
+The sample local.conf file should be under the samples directory in the devstack repository. Replace `admin` to a strong password.
 
 #### Start the install
 ```
