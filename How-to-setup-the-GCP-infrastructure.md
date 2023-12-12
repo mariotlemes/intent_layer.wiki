@@ -57,7 +57,7 @@ gcloud compute instances create openstack-vm --project=intent-layer --zone=south
 
 If success, we should see the VMs running in google cloud console:
 
-![vms instances](https://github.com/mariotlemes/intent_layer/blob/master/fig/vm-final-running.png)
+![vms instances](https://github.com/mariotlemes/intent_layer/blob/master/fig/vms-final-running.png)
 
 > **Final notes**:
 - `10.158.0.9` and `35.198.16.184` are the private/public IPv4 address of `osm-vm`.  Now, you can go to [OSM installation](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM).
