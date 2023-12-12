@@ -1,3 +1,5 @@
+In Google Cloud Plataform, it is necessary open ports to suitable connection.
+
 ### Allow HTTPs
 To create a rule to allow `HTTPS` traffic, type in google shell:
 
