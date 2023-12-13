@@ -6,7 +6,14 @@ In `OSM VM`, type:
 osm vim-create --name openstack --user admin --password admin \
     --auth_url http://10.158.0.20/identity/v3 --tenant admin --account_type openstack --config='{use_floating_ip:True}
 ```
->Note: An `openstack-site` VIM will be add in OSM. Note that `10.158.0.20` is the IPv4 address of `Openstack VM`, and `admin` is the password configured at openstack installation.
+>Note: 
+- `--name`: VIM name.
+- `--user`: user with privileges in OpenStack
+- `--password`: key of --user
+- `--auth_url`: URL authentication at OpenStack
+- `--tenant`: project in OpenStack that VMs will be created.
+- `--account_type`: type of account. 
+- `--config`: additional parameters. When true a management interface of a VNFD is automatically asigned a floating_ip -if possible.
 
 In Open Source Mano GUI, you see the new configured VIM:
 
