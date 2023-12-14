@@ -16,7 +16,6 @@ To associate `ONOS SDN controller` to `OpenStack`:
 
 ```
 osm vim-update openstack --sdn_controller onos
-
 ```
 
 [Reference](https://osm.etsi.org/docs/user-guide/latest/04-vim-setup.html#sdn-assist)
