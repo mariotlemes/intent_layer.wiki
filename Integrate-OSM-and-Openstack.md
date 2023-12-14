@@ -14,7 +14,7 @@ osm vim-create --name openstack --user admin --password admin --auth_url http://
 - `--tenant`: project in OpenStack that VMs will be created;
 - `--account_type`: type of account;
 - `--config`: additional parameters;
-- `--security_groups`: to be used for the deployment;
+- `--security_groups`: rules to allow traffic inside virtual machines instances created in OpenStack;
 - `--keypair`: public key in OpenStack;
 - `--use_floating_ip`: a management interface of a VNFD is automatically assigned a floating_ip.
 
