@@ -44,7 +44,7 @@ app activate org.onosproject.workflow.ofoverlay
 
 The output:
 
-![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/apps.png)
+![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/apps-activated.png)
 
 
 ### Access `ONOS UI`
