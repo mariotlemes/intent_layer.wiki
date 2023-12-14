@@ -10,12 +10,12 @@ The registered SDN Controllers could be view in Open Source Mano Dashboard (http
 
 ![SND controller in OSM](https://github.com/mariotlemes/intent_layer/blob/master/fig/sdn-controller-conf.png)
 
-## Associate the SDN controller to a VIM
+## Associate the SDN controller to OpenStack
 
-To associate `ONOS SDN controller` to `VIM`:
+To associate `ONOS SDN controller` to `OpenStack`:
 
 ```
-osm vim-update openstack-site --sdn_controller onos
+osm vim-update openstack --sdn_controller onos
 
 ```
 
