@@ -9,7 +9,7 @@ osm vim-create --name openstack --user admin --password admin --auth_url http://
 >Note: 
 - `--name`: VIM name.
 - `--user`: user with privileges in OpenStack
-- `--password`: key of --user
+- `--password`: key of user
 - `--auth_url`: URL authentication at OpenStack
 - `--tenant`: project in OpenStack that VMs will be created.
 - `--account_type`: type of account. 
