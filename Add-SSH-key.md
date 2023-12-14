@@ -27,7 +27,7 @@ The output:
 To perform `SSH` to `VM`, use the `public IPv4 address` and type:
 
 ```
-sudo ssh -i ~/.ssh/gcp-keys mariotl@35.198.7.87
+sudo ssh -i ~/.ssh/gcp-keys mariotl@IP_ADDRESS_OSM
 ```
->Note: `gcp-keys` is a private SSH key. `mariotl` is the user and `35.198.7.87` is the public IPv4 address. 
+>Note: `gcp-keys` is a private SSH key. `mariotl` is the user and `IP_ADDRESS_OSM` is the public IPv4 address. 
 Adjust the data according to your needs.
