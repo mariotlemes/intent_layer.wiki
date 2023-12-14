@@ -3,7 +3,7 @@
 In `OSM VM`, type the following command. The **--url** options contains the IPv4 address for OSM, and the **--user** and **--password** are the credentials.
 
 ```
-osm sdnc-create --name onos --type onos_vpls --url http://10.158.0.3 --user admin --password admin
+osm sdnc-create --name onos --type onos_vpls --url http://10.158.0.2 --user admin --password admin
 ```
 
 The registered SDN Controllers could be view in Open Source Mano Dashboard (http:<IP_ADDRESS_OSM>/snd/details). Remember to alter IP_ADDRESS_OSM to suitable OSM IPv4 address. 
