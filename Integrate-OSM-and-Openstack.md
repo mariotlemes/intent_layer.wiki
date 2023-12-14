@@ -7,15 +7,15 @@ osm vim-create --name openstack --user admin --password admin --auth_url http://
 --tenant demo --account_type openstack --config='{security_groups: default, keypair: gcp-keys, use_floating_ip: True}'
 ```
 >Note: 
-- `--name`: VIM name.
-- `--user`: user with privileges in OpenStack
-- `--password`: key of user
-- `--auth_url`: URL authentication at OpenStack
-- `--tenant`: project in OpenStack that VMs will be created.
-- `--account_type`: type of account. 
-- `--config`: additional parameters.
-- `--security_groups`: to be used for the deployment
-- `--keypair`: public key in OpenStack.
+- `--name`: VIM name;
+- `--user`: user with privileges in OpenStack;
+- `--password`: key of user;
+- `--auth_url`: URL authentication at OpenStack;
+- `--tenant`: project in OpenStack that VMs will be created;
+- `--account_type`: type of account;
+- `--config`: additional parameters;
+- `--security_groups`: to be used for the deployment;
+- `--keypair`: public key in OpenStack;
 - `--use_floating_ip`: a management interface of a VNFD is automatically assigned a floating_ip.
 
 In Open Source Mano GUI, you see the new configured VIM:
