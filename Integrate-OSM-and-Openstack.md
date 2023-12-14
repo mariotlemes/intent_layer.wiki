@@ -3,7 +3,7 @@
 In `OSM VM`, type:
 
 ```
-osm vim-create --name openstack --user admin --password admin --auth_url http://10.158.0.10/identity/v3 \
+osm vim-create --name openstack --user admin --password admin --auth_url http://10.158.0.3/identity/v3 \
 --tenant demo --account_type openstack
 ```
 >Note: 
