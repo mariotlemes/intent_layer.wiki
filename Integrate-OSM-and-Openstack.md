@@ -24,7 +24,7 @@ In Open Source Mano GUI, you see the new configured VIM:
 
 To see details, click in `i button`:
 
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/vim-2.png)
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/vim2.png)
 
 
 
