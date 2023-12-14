@@ -4,7 +4,7 @@ In `OSM VM`, type:
 
 ```
 osm vim-create --name openstack --user admin --password admin --auth_url http://10.158.0.3/identity/v3 \
---tenant demo --account_type openstack
+--tenant demo --account_type openstack --config='{security_groups: default, keypair: gcp-keys, use_floating_ip: True}'
 ```
 >Note: 
 - `--name`: VIM name.
