@@ -49,9 +49,9 @@ The output:
 
 ### Access `ONOS UI`
 
-In our case, `35.199.94.95` is the `public IPv4` address `OSM VM`. Then, we type http://35.199.94.95:8181/onos/ui/login.html
+To access ONOS UI, type http://35.199.94.95:8181/onos/ui/login.html
 
-![Onos ui](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-ui.png)
+![Onos ui](https://github.com/mariotlemes/intent_layer/blob/master/fig/onos-gui.png)
 
 >
 > **Note**: the default username is `onos` and the password is `rocks`.
