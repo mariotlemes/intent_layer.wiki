@@ -9,7 +9,7 @@ sudo docker pull onosproject/onos
 Run a single instance of `ONOS`
 
 ```
-sudo docker run -t -d -p 8181:8181 -p 8101:8101 -p 5005:5005 -p 830:830 --name onos onosproject/onos
+sudo docker run -t -d -p 8181:8181 -p 8101:8101 -p 5005:5005 -p 830:830 --restart unless-stopped --name onos onosproject/onos
 ```
 
 Ensure that the container is `UP` and `RUNNING` with `sudo docker ps`:
