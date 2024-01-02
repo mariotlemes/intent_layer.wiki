@@ -24,30 +24,19 @@ sudo apt install qttools5-dev-tools -y
 cd ~ && git clone https://github.com/mariotlemes/intent_layer.git
 ```
 
-**3)** Export the os environment IP_ADDRESS_OSM, where **A.B.C.D** represents the IPv4 address for OSM (Open
-Source Mano):
+**3)** Export the IP_ADDRESS_OSM OS environment
 ```
-export IP_ADDRESS_OSM="35.199.94.95""
+export IP_ADDRESS_OSM="A.B.C.D"
 ```
+>Note:
+**A.B.C.D** represents the IPv4 address for OSM (OpenSource Mano).
 
-**4)** Install requirements.txt:
+**4)** Create venv and install requirements.txt:
 ```
 cd ~/intent_layer
-```
-
-```
 python3 -m venv .venv
-```
-
-```
 source .venv/bin/activate
-```
-
-```
 pip install --upgrade pip
-```
-
-```
 pip3 install -r requirements.txt
 ```
 
