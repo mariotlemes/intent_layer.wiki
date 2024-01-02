@@ -53,8 +53,6 @@ pip3 install -r requirements.txt
 
 ## Running
 
-**1)** intent-GUI:
-
 ```
-python3 ~/intent_layer/intentgui.py
+python3 ~/intent_layer/main.py
 ```
