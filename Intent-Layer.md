@@ -27,7 +27,7 @@ cd ~ && git clone https://github.com/mariotlemes/intent_layer.git
 **3)** Export the os environment IP_ADDRESS_OSM, where **A.B.C.D** represents the IPv4 address for OSM (Open
 Source Mano):
 ```
-export IP_ADDRESS_OSM="A.B.C.D"
+export IP_ADDRESS_OSM="35.199.94.95""
 ```
 
 **4)** Install requirements.txt:
