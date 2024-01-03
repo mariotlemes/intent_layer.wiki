@@ -1,4 +1,4 @@
-## Slice intent deployment time
+## Slice Intent Deployment Time
 
 ## Impact of number of Virtual Network Functions (VNFs)
 
