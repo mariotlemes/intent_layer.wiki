@@ -43,5 +43,5 @@ pip3 install -r requirements.txt
 ## Running
 
 ```
-python3 ~/intent_layer/main.py
+python3 ~/intent_layer/src/main.py
 ```
