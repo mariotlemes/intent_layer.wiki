@@ -24,7 +24,7 @@ The output:
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-keys.png)
 
 ### Access `VM` using `SSH`
-To perform `SSH` to `VM`, use the `public IPv4 address` and type:
+To perform `SSH` to `VM`, use the `public IPv4 address` and type (adjust):
 
 ```
 sudo ssh -i ~/.ssh/gcp-keys mariotl@IP_ADDRESS_OSM
