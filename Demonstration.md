@@ -49,7 +49,43 @@
 
 * Creation and instantiation network service instance
 
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-create-instantiate.png) 
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-create-instantiate-process.png) 
+
+### Verification 
+
+
+#### 1. OSM - VNFd descriptors
+
+
+#### 2. OSM - NS descriptor
+
+
+#### 3. NS instance
+
+
+#### 4. OpenStack instances
+
+
+#### 5. OpenStack topology
+
+### Connectivity
+
+### 1. Ping between OpenStack VM and VNF instances
+
+
+### 2. SSH to VNF instance
+
+
+### 3. Ping between VNF instances.
+
+
+
+
+
+
+
+
+
 
 
 
