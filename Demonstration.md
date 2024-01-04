@@ -18,14 +18,16 @@
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/output-installation.png)
 
-#### Running main application
+### Running main application
 
+#### Home
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/home-intent-GUI.png)
 
+#### List of Intents
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/list-of-intents-GUI.png)
 
+#### About
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/about-GUI.png)
-
 
 
 ## Demonstration
