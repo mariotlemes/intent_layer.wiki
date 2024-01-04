@@ -1,6 +1,6 @@
 ### General description
 
-* After running the main file (i.e., python3 src/main.py), a database file called `system.db` will be created in the main project folder. To simulate a new intent, you must click on `new intent` at GUI. This PoC only considers the intention name and the number of virtual functions to be instantiated as a customization option. After including a new intent, the vertical can see the list of intents created using the button `list of intents`. The intent list shows the name of the intent, the number of virtual functions and the status (started, instantiated and deployed). 
+* After running the main file (i.e., python3 src/main.py), a database file called `system.db` will be created in the main project folder. To simulate a new intent, you must click on `new intent` at GUI. This PoC only considers the intent name and the number of virtual functions to be instantiated as a customization option. After including a new intent, the vertical can see the list of intents created using the button `list of intents`. The intent list shows the name of the intent, the number of virtual functions and the status (started, instantiated and deployed). xx
 
 * Similar to the reference [](article), every slice is composed at minimum of 1 Virtual Functions (VF) which requires 2vCPU, 2572MB of RAM and 20GB of storage and others N VFs (N corresponds to the number of virtual functions specified in intent's GUI) which requires 1vCPU, 512 MB of RAM and 10 GB of storage. For testing purposes, when the intent is submitted, the intent translation is triggered. 
 
