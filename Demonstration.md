@@ -70,13 +70,13 @@
 
 ### Connectivity
 
-### 1. Ping between OpenStack VM and VNF instances
+#### 1. Ping between OpenStack VM and VNF instances
 
 
-### 2. SSH to VNF instance
+#### 2. SSH to VNF instance
 
 
-### 3. Ping between VNF instances.
+#### 3. Ping between VNF instances.
 
 
 
