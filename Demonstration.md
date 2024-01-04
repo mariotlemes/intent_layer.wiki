@@ -56,27 +56,35 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-instantiation-time.png) 
 
 
-### Verification 
+### Checking 
 
-#### 1. OSM - VNFd descriptors
+#### 1. OSM
+ 
+* a. Onboarded VNFd descriptors
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/vnfd-package.png) 
 
-#### 2. OSM - NS descriptor
+* b. Onboarded NS descriptor
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/nsd-package.png) 
 
-#### 3. NS instance
+#### 2. NS instance
+
+* a. Status
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-instance.png) 
 
+* b. Details
+
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-instance-detail.png) 
 
-#### 4. OpenStack instances
+#### 3. OpenStack 
+
+* a. Created instances
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-instances.png) 
 
-#### 5. OpenStack network topology
+* b. Network topology
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-network-topology.png) 
 
@@ -88,8 +96,7 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-vm-openstack.png) 
 
 
-#### 2. Ping between OpenStack VM and VNF instances
-
+#### 2. Communication between OpenStack VM and VNF instances
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ping-vnf.png) 
 
 
@@ -97,7 +104,7 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-vnf.png) 
 
 
-#### 4. Ping between VNF instances.
+#### 4. Communication between VNF instances.
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ping-inter-vnfs.png) 
 
 
