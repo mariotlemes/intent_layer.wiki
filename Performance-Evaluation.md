@@ -1,10 +1,4 @@
 ## General description
-After running the main file (i.e., python3 src/main.py), a database file called `system.db` will be created in the main project folder. To simulate a new intent, you must click on `new intent` at GUI. This PoC only considers the intention name and the number of virtual functions to be instantiated as a customization option, as can be seen in Figure X. After including a new intent, the vertical can see the list of intents created using the button `list of intents`. The intent list shows the name of the intent, the number of virtual functions and the status (started, instantiated and deployed).
-
-Similar to the reference [](article), every slice is composed at minimum of 1 Virtual Functions (VF) which requires 2vCPU, 2572MB of RAM and 20GB of storage and others N VFs (N corresponds to the number of virtual functions specified in intent`s GUI) which requires 1vCPU, 512 MB of RAM and 10 GB of storage.
-
-The `Intent Engine` extracts the request from a vertical through the data in database and transform the intent into a intermediate representation called Network Intent LanguagE (NILE) . The `Intent Translator` module receives the intent expressed in NILE and extracts the name and the required number of VFs. The intent is then mapped to a set of descriptors, namely i) Virtual Network Function Descriptors (VNFDs), which define the behavior of each VF, and ii) one NSD, which defines how the VFs are connected in the network provided in the slice. Once the descriptors are correctly associated to the vertical's intent, the `OSM Handler` module (osm_handler.py) interacts with Open Source Mano (OSM) via its REST API to onboard the descriptors and deploy the Network Slice (NS) Instance. The OSM processes the NS and if no errors are found, the slice instance is created. This finalizes the deployment process, which does not require any technical expertise or manual intervention from the vertical.
-
 
 ## Slice Intent Deployment Time
 
