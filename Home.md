@@ -7,7 +7,7 @@
 * **(2)** [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
 * **(3)** [Add SSH keys](https://github.com/mariotlemes/intent_layer/wiki/Add-SSH-key)
 
-#### Section 2 - Installation ([OSM](https://osm.etsi.org/) and [OpenStack](https://www.openstack.org/)
+#### Section 2 - Installation ([OSM](https://osm.etsi.org/) and [OpenStack](https://www.openstack.org/))
 * **(1)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
 * **(2)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
 
