@@ -22,7 +22,6 @@
 * **(3)** [Features description](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#features-description)
 * **(4)** [Install](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#installing)
 * **(5)** [Run](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#running)
-* **(6)** [Tests]()
-* **(7)** [Perfomance Evaluation]()
+* **(6)** [Perfomance Evaluation]()
 
 --- 
