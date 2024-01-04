@@ -89,7 +89,7 @@
 
 
 #### 3. SSH to VNF instance
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ping-vnf.png) 
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-vnf.png) 
 
 
 #### 4. Ping between VNF instances.
