@@ -35,3 +35,18 @@
 #### Submit intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/submit-intent.png)
 
+#### Translation intent
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
+
+#### Onboarding VNF and NS descriptors
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-descriptor.png) 
+
+
+
+
+
+
+
