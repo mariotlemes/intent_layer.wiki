@@ -46,4 +46,11 @@ To access OSM dashboard, use the OSM public IPv4 address. In this case, [http://
 
 >Note: The default credentials are admin/admin.
 
+After login, you should see:
+
+![OSM home](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-dash-after-login.png)
+
+
+
+
 
