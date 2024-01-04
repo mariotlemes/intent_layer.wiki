@@ -30,6 +30,8 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/about-GUI.png)
 
 
-## Demonstration
+### Demonstration
 
+#### Submit intent
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/submit-intent.png)
 
