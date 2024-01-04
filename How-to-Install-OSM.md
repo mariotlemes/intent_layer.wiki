@@ -19,12 +19,12 @@ gcloud compute ssh --zone "southamerica-east1-b" "osm" --project "intent-layer"
 ```
 ### Installing `OSM`
 
-On `OSM machine` to install `Release 14`, type:
+On `OSM machine` to install `Release 15`, type:
 
 ```
-wget http://osm-download.etsi.org/ftp/osm-14.0-fourteen/install_osm.sh
+wget http://osm-download.etsi.org/ftp/osm-15.0-fifteen/install_osm.sh
 chmod +x install_osm.sh
-./install_osm.sh -R ReleaseFOURTEEN-daily -t releasefourteen-daily -r testing -y
+./install_osm.sh -R ReleaseFIFTEEN-daily -t releasefifteen-daily -r testing -y
 ```
 
 ### Verify the installation
