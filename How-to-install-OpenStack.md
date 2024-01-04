@@ -66,7 +66,7 @@ The sample local.conf file should be under the samples directory in the devstack
 ./stack.sh
 ````
 > **Warning**:
-The process 15 - 30 minutes, largely depending on the speed of your internet connection. Many git trees and packages will be installed during this process.
+The process takes around 30 minutes, largely depending on the speed of your internet connection. Many git trees and packages will be installed during this process.
 
 ### Accessing the `OpenStack GUI (a.k.a Horizon)`
 
