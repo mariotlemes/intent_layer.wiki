@@ -40,7 +40,7 @@ You should see:
 
 ### Accessing the `OSM` GUI.
 
-To access OSM dashboard, use the OSM public IPv4 address. 
+To access OSM dashboard, use the OSM public IPv4 address. In this case, [](http://35.199.94.95/login) will open OSM in a browser.
 
 ![OSM UI](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-dashboard.png)
 
