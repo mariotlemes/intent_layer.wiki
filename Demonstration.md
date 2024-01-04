@@ -38,16 +38,16 @@
 #### 2. Translation intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
 
-#### 3. Onboarding and Instantiation
+#### 3. Onboarding and Instantiation 
 *  Cleanning OSM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
 
-* Upload descriptors - VNFd and NSd
+* Onboarding descriptors - VNF and NS
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-descriptor.png) 
 
-* Create and instantiation network service instance
+* Creation and instantiation network service instance
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-create-instantiate.png) 
 
