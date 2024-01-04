@@ -32,22 +32,22 @@
 
 ### Demonstration
 
-#### Submit intent
+#### 1. Submit intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/submit-intent.png)
 
-#### Translation intent
+#### 2. Translation intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
 
-#### Onboarding and Instantiation
-1. Cleanning OSM
+#### 3. Onboarding and Instantiation
+*  Cleanning OSM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
 
-2. Upload descriptors - VNFd and NSd
+* Upload descriptors - VNFd and NSd
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-descriptor.png) 
 
-3. Create and instantiation network service instance
+* Create and instantiation network service instance
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-create-instantiate.png) 
 
