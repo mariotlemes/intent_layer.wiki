@@ -1,4 +1,4 @@
-## General description
+### General description
 
 * After running the main file (i.e., python3 src/main.py), a database file called `system.db` will be created in the main project folder. To simulate a new intent, you must click on `new intent` at GUI. This PoC only considers the intention name and the number of virtual functions to be instantiated as a customization option. After including a new intent, the vertical can see the list of intents created using the button `list of intents`. The intent list shows the name of the intent, the number of virtual functions and the status (started, instantiated and deployed). 
 
@@ -8,8 +8,11 @@
 
 * Once the descriptors are correctly associated to the vertical's intent, the `OSM Handler` module (osm_handler.py) interacts with Open Source Mano (OSM) via its REST API to onboard the descriptors and deploy the Network Slice (NS) Instance. First, all NS, VNFd, and NSd are deleted from OSM. After, according to result of mapping between intent and descriptors, the VNFd and NSd are onboarded into OSM. Then, the instance is created and initiated. The OSM processes the NS and if no errors are found, the slice instance is created. This finalizes the deployment process, which does not require any technical expertise or manual intervention from the vertical.
 
-## Installation
+### Installation
 
+## Clonning and installing necessary packages
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/installation.png)
 
 
 ## Demonstration
