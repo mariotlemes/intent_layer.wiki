@@ -10,11 +10,9 @@
 #### Section 2 - Installation ([OSM](https://osm.etsi.org/), [OpenStack](https://www.openstack.org/), [ONOS](https://opennetworking.org/onos/) and [Mininet](https://mininet.org/))
 * **(1)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
 * **(2)** [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack)
-* **(3)** [Install ONOS and Mininet](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-ONOS-and-MININET)
 
-#### Section 3 - Integrations
+#### Section 3 - Integration
 * **(1)** [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/Integrate-OSM-and-Openstack)
-* **(2)** [Integrate OSM and ONOS](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-OSM-and-ONOS)
 
 ###  **`Intent Layer`**
 * **(1)** [Architecture](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#architecture)
