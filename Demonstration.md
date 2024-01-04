@@ -32,87 +32,79 @@
 
 ### Demonstration
 
-#### 1. Submit intent
+#### **1.** Submit intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/submit-intent.png)
 
-#### 2. Translation intent
+#### **2.** Translation intent
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
 
-#### 3. Onboarding and Instantiation 
-* a. Cleanning OSM
+#### **3.** Onboarding and Instantiation 
+* _a._ Cleanning OSM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
 
-* b. Onboarding descriptors - VNF and NS
+* _b._ Onboarding descriptors - VNF and NS
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-descriptor.png) 
 
-* c. Creation and instantiation network service instance
+* _c._ Creation and instantiation network service instance
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-create-instantiate-process.png) 
 
-* d. Time results
+* _d._ Time results
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-instantiation-time.png) 
 
-
 ### Checking 
 
-#### 1. OSM
+#### **1.** OSM
  
-* a. Onboarded VNFd descriptors
+* _a._ Onboarded VNFd descriptors
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/vnfd-package.png) 
 
-* b. Onboarded NS descriptor
+* _b._ Onboarded NS descriptor
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/nsd-package.png) 
 
-#### 2. NS instance
+#### **2.** NS instance
 
-* a. Status
+* _a._ Status
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-instance.png) 
 
-* b. Details
+* _b._ Details
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-instance-detail.png) 
 
-#### 3. OpenStack 
+#### **3.** OpenStack 
 
-* a. Created instances
+* _a._ Created instances
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-instances.png) 
 
-* b. Network topology
+* _b._ Network topology
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/openstack-network-topology.png) 
 
 
 ### Connectivity tests
 
-####  1. SSH to OpenStack VM
+####  **1.** SSH to OpenStack VM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-vm-openstack.png) 
 
 
-#### 2. Communication between OpenStack VM and VNF instances
+#### **2.** Communication between OpenStack VM and VNF instances
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ping-vnf.png) 
 
 
-#### 3. SSH to VNF instance
+#### **3.** SSH to VNF instance
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ssh-vnf.png) 
 
 
-#### 4. Communication between VNF instances.
+#### **4.** Communication between VNFs
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ping-inter-vnfs.png) 
-
-
-
-
-
-
-
 
 
 
