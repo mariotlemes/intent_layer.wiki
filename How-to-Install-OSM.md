@@ -42,8 +42,8 @@ You should see:
 
 To access OSM dashboard, use the OSM public IPv4 address. In this case, [http://35.199.94.95/login](http://35.199.94.95/login) will open OSM in a browser.
 
-![OSM UI](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-dashboard.png)
+![OSM UI](https://github.com/mariotlemes/intent_layer/blob/master/fig/osm-dash.png)
 
->Note: The default credentials are admin/admin
+>Note: The default credentials are admin/admin.
 
 
