@@ -5,7 +5,7 @@
 #### Section 1 - Infrastructure ([Google Cloud Plataform](https://cloud.google.com/?hl=pt-BR))
 * **(1)**  [Set up the VMs](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * **(2)** [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
-* **(3)** [Add SSH keys](https://github.com/mariotlemes/intent_layer/wiki/Add-SSH-key)
+* **(3)** [Add SSH keys](https://github.com/mariotlemes/intent_layer/wiki/SSH-keys)
 
 #### Section 2 - Installation ([OSM](https://osm.etsi.org/) and [OpenStack](https://www.openstack.org/))
 * **(1)** [Install OSM](https://github.com/mariotlemes/intent_layer/wiki/How-to-Install-OSM)
