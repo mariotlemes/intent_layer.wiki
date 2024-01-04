@@ -10,11 +10,21 @@
 
 ### Installation
 
-### Clonning and installing necessary packages
+#### Clonning and installing necessary packages
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/installation.png)
 
+#### Output installation:
+
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/output-installation.png)
+
+#### Running main application
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/home-intent-GUI.png)
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/list-of-intents-GUI.png)
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/about-GUI.png)
 
 
 
