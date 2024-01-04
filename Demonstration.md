@@ -8,3 +8,6 @@
 
 * Once the descriptors are correctly associated to the vertical's intent, the `OSM Handler` module (osm_handler.py) interacts with Open Source Mano (OSM) via its REST API to onboard the descriptors and deploy the Network Slice (NS) Instance. First, all NS, VNFd, and NSd are deleted from OSM. After, according to result of mapping between intent and descriptors, the VNFd and NSd are onboarded into OSM. Then, the instance is created and initiated. The OSM processes the NS and if no errors are found, the slice instance is created. This finalizes the deployment process, which does not require any technical expertise or manual intervention from the vertical.
 
+## Installation
+
+## Running
