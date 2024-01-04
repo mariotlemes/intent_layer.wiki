@@ -39,8 +39,11 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
 
 #### Onboarding VNF and NS descriptors
+1. Cleanning OSM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
+
+2. Onboarding VFDs and NSd
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/onboarding-descriptor.png) 
 
