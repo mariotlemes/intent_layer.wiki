@@ -10,7 +10,7 @@
 
 ### Installation
 
-## Clonning and installing necessary packages
+### Clonning and installing necessary packages
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/installation.png)
 
