@@ -14,7 +14,7 @@
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/installation.png)
 
-#### **2.** Output installation:
+#### **2.** Output installation
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/output-installation.png)
 
