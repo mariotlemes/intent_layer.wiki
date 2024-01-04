@@ -39,7 +39,7 @@
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/translation-intent.png) 
 
 #### 3. Onboarding and Instantiation 
-*  Cleanning OSM
+*  > Cleanning OSM
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/cleanning-environment.png) 
 
