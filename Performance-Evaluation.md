@@ -1,8 +1,11 @@
 ## General description
-We perform two tests for performance evaluation of intent layer. The first one consider the impact of execution among 
+We perform two tests for performance evaluation of intent layer. The first one considers the impact of execution time of intent framework elements (translating, onboarding and instantiation) and the second considers the impact of number of virtual virtual functions to be instantiated.
 
-The first one shows the average time (10 runs)
+
 ## Execution time 
+We first consider the overall slice intent instantiation time, measured as the time from when a vertical requests an intent to the time when network instance is created in OSM. In this test, we fixed the number of virtual functions to 2. Then, we perform 10 runs of experiments. 
+Results show that the main component of the overall execution is due to instantiation time at OSM (around X% of overall time), while the remaining time is to onboard descriptors (X %). The translation time of the intent is negligible (less than 0,5s)
+
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png)
 
