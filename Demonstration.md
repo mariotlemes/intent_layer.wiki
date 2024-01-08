@@ -23,11 +23,8 @@
 #### **1.** Home
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/home-intent-GUI.png)
 
-#### **2.** List of Intents
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/list-of-intents-GUI.png)
-
-#### **3.** About
-![](https://github.com/mariotlemes/intent_layer/blob/master/fig/about-GUI.png)
+#### **2.** List of Intents/About
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/list-intents-about.png)
 
 
 ### Demonstration
