@@ -24,3 +24,5 @@ We first consider the overall slice intent instantiation time, measured as the t
 
 ### Impact of number of Virtual Network Functions (VNFs)
 
+https://github.com/mariotlemes/intent_layer/blob/master/plot/instantiation-time.png
+
