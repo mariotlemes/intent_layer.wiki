@@ -13,7 +13,7 @@ We perform two tests for performance evaluation of intent layer. The first one c
     - CPU: 8vCPU M1 ARM64;
     - RAM: 16GB;
     - Hard drive: 500GB;
-    - Mac OS Sonoma 14.2.1.
+    - OS Sonoma 14.2.1.
 
 
 #### Execution time 
