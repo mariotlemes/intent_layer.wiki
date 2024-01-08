@@ -24,7 +24,9 @@ We first consider the `overall slice intent instantiation time`, measured as the
 
 #### Impact of number of Virtual Network Functions (VNFs)
 
-The impact of number of VNFs is linear. Results show that as the number of VFs increases, the overall instantiation time linearly increases. This is mainly due to the characteristics of the OSM which handles the creation and the configuration of the VNFDs that constitute the
+The impact of number of VNFs is linear. We have generated 5 different NSDs characterized by an increasing number of VFs, ranging from
+2 to 6. For each case, 10 iterations have been performed and then the average value of the overall slice instantiation time has
+been evaluated.Results show that as the number of VFs increases, the overall instantiation time linearly increases. This is mainly due to the characteristics of the OSM which handles the creation and the configuration of the VNFDs that constitute the
 NSD sequentially following the order of their appearance in the descriptor.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/instantiation-time.png) 
