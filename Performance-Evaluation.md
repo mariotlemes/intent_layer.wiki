@@ -4,15 +4,15 @@ We perform two tests for performance evaluation of intent layer. The first one c
 ### Hardware used in performance evaluation
 
 - OSM/OpenStack (Google Cloud Plataform):
-    - CPU: 4vCPU AMD64 .
-    - RAM: 16GB.
-    - Hard drive: 500GB.
-    - OS GNU/Linux Ubuntu 22.04
+    - CPU: 4vCPU AMD64;
+    - RAM: 16GB;
+    - Hard drive: 500GB;
+    - OS GNU/Linux Ubuntu 22.04.
 
 - Local Machine:
-    - CPU: 8vCPU M1 ARM64 .
-    - RAM: 16GB.
-    - Hard drive: 500GB.
+    - CPU: 8vCPU M1 ARM64;
+    - RAM: 16GB;
+    - Hard drive: 500GB;
     - Mac OS Sonoma 14.2.1.
 
 
