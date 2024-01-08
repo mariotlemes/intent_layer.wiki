@@ -54,7 +54,11 @@
 
 ### Checking 
 
-#### **1.** OSM
+#### **1.** Intent GUI
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/fig/intent-status.png) 
+
+#### **2.** OSM
  
 * _a._ Onboarded VNFd descriptors
 
@@ -64,7 +68,7 @@
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/nsd-package.png) 
 
-#### **2.** NS instance
+#### **3.** NS instance
 
 * _a._ Status
 
@@ -74,7 +78,7 @@
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/fig/ns-instance-detail.png) 
 
-#### **3.** OpenStack 
+#### **4.** OpenStack 
 
 * _a._ Created instances
 
