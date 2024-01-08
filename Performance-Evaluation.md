@@ -17,17 +17,15 @@ We perform two tests for performance evaluation of intent layer. The first one c
 
 
 #### Execution time 
-We first consider the `overall slice intent instantiation time`, measured as the time from when a vertical requests an intent to the time when network instance is created in OSM. In this test, we fixed the number of virtual functions to 2. Then, we perform 10 runs of experiment and show the average time. Results show that the main component of the overall execution is due to `instantiation` time at OSM (around 93% of overall time), while the remaining time is for `onboarding` descriptors (around 6% of overall time). The `translation` time of the intent is negligible (less than 0,5s).
-
+We first consider the `overall slice intent instantiation time`, measured as the time from when a vertical requests an intent to the time when network instance is created in OSM. In this test, we fixed the number of virtual functions to 2. Then, we perform 10 runs of experiment and show the average time. Results shows that the instantiation time within OSM seems to be the predominant factor in the overall execution time, accounting for roughly 93%. Additionally, onboarding descriptors contribute approximately 6%, while the translation time is insignificantly small, less than 0.5 seconds.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png)
 
 #### Impact of number of Virtual Network Functions (VNFs)
 
-The impact of number of VNFs is linear. We have generated 5 different NSDs characterized by an increasing number of VFs, ranging from
+We have generated 5 different NSDs characterized by an increasing number of VFs, ranging from
 2 to 6. For each case, 10 iterations have been performed and then the average value of the overall slice instantiation time has
-been evaluated.Results show that as the number of VFs increases, the overall instantiation time linearly increases. This is mainly due to the characteristics of the OSM which handles the creation and the configuration of the VNFDs that constitute the
-NSD sequentially following the order of their appearance in the descriptor.
+been evaluated. Results indicates a linear increase in the overall instantiation time as the number of VFs (Virtual Functions) rises. This behavior primarily stems from the nature of OSM, which manages the sequential creation and configuration of the VNFDs (Virtual Network Function Descriptors) that form the NSD (Network Service Descriptor). OSM process these descriptors in the order of their appearance within the descriptor, leading to the observed correlation between the number of VFs and the instantiation time.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/instantiation-time.png) 
 
