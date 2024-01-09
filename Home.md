@@ -12,7 +12,7 @@
 * [Install Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-install-OpenStack).
 
 #### Section 3 - How to integrate
-* [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-Integrate-OSM-and-Openstack).
+* [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-OSM-and-Openstack).
 
 ###  **`Intent Layer`**
 * [Architecture](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#architecture);
