@@ -3,7 +3,7 @@
 ### `Getting started`
 
 #### Section 1 - How to set up infrastructure ([Google Cloud Plataform](https://cloud.google.com/?hl=pt-BR))
-* [Set up the VMs](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
+* [Create Virtual Machines](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)
 * [Add firewall rules](https://github.com/mariotlemes/intent_layer/wiki/Firewall-rules)
 * [Add SSH keys](https://github.com/mariotlemes/intent_layer/wiki/SSH-keys)
 
