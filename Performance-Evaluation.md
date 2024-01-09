@@ -7,7 +7,7 @@ We perform two tests for performance evaluation of intent layer. The first one c
     - CPU: 4vCPU AMD64;
     - RAM: 16GB;
     - Hard drive: 500GB;
-    - OS GNU/Linux Ubuntu 22.04.
+    - OS GNU/Linux Ubuntu 22.04 (Jammy Jellyfish).
 
 - Local Machine:
     - CPU: 8vCPU M1 ARM64;
