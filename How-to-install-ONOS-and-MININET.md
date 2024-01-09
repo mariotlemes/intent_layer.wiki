@@ -38,7 +38,7 @@ app activate org.onosproject.drivers.polatis.openflow org.onosproject.pipelines.
 
 The output:
 
-![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/apps-activated.png)
+![apps](https://github.com/mariotlemes/intent_layer/blob/master/fig/app-onos-activate-output.png)
 
 
 ### Access `ONOS UI`
