@@ -3,7 +3,7 @@
 ### `Getting started`
 
 #### Section 1 - How to set up infrastructure ([Google Cloud Plataform](https://cloud.google.com/?hl=pt-BR))
-* [Create Virtual Machines](https://github.com/mariotlemes/intent_layer/wiki/How-to-set-up-the-GCP-infrastructure);
+* [Create virtual machines](https://github.com/mariotlemes/intent_layer/wiki/How-to-set-up-the-GCP-infrastructure);
 * [Manage firewall rules](https://github.com/mariotlemes/intent_layer/wiki/How-to-manage-firewall-rules);
 * [Manage SSH keys](https://github.com/mariotlemes/intent_layer/wiki/How-to-manage-SSH-keys).
 
@@ -21,6 +21,6 @@
 * [Install](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#installing);
 * [Run](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#running);
 * [Demonstration](https://github.com/mariotlemes/intent_layer/wiki/Demonstration);
-* [Perfomance Evaluation](https://github.com/mariotlemes/intent_layer/wiki/Performance-Evaluation).
+* [Perfomance evaluation](https://github.com/mariotlemes/intent_layer/wiki/Performance-Evaluation).
 
 --- 
