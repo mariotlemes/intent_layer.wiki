@@ -3,21 +3,21 @@ We perform two tests for performance evaluation of intent layer. The first one c
 
 #### Hardware/software used in tests
 
-1.  OSM (Virtual Machine in GCP):
+1.  `OSM` (Virtual Machine in GCP):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**;
     - OSM version: **15.0**.
 
-2.  OpenStack (Virtual Machine in GCP):
+2.  `OpenStack` (Virtual Machine in GCP):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**
     - OpenStack version: **6.4.0**
 
-3.  Local Machine:
+3.  `Local Machine`:
     - CPU: **8vCPU M1 ARM64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
