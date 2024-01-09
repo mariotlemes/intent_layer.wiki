@@ -3,14 +3,14 @@ We perform two tests for performance evaluation of intent layer. The first one c
 
 #### Hardware/software used in tests
 
-1.  `OSM` (Virtual Machine in GCP):
+1.  `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**;
     - OSM version: **15.0**.
 
-2.  `OpenStack` (Virtual Machine in GCP):
+2.  `OpenStack` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
