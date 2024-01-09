@@ -3,26 +3,25 @@ We perform two tests for performance evaluation of intent layer. The first one c
 
 #### Hardware/software used in tests
 
-- OpenStack (Google Cloud Plataform):
-    - CPU: 4vCPU AMD64;
-    - RAM: 16GB;
-    - Hard drive: 500GB;
-    - OS Version: Ubuntu 22.04 jammy
-    - OpenStack version: 6.4.0
+1.  OSM (Virtual Machine in GCP):
+    - CPU: **4vCPU AMD64**;
+    - RAM: **16GB**;
+    - Hard drive: **500GB**;
+    - OS Version: **Ubuntu 22.04 jammy**;
+    - OSM version: **15.0**.
 
-- OSM (Google Cloud Plataform):
-    - CPU: 4vCPU AMD64;
-    - RAM: 16GB;
-    - Hard drive: 500GB;
-    - OS Version: Ubuntu 22.04 jammy
-    - OSM version: 15.0
+2.  OpenStack (Virtual Machine in GCP):
+    - CPU: **4vCPU AMD64**;
+    - RAM: **16GB**;
+    - Hard drive: **500GB**;
+    - OS Version: **Ubuntu 22.04 jammy**
+    - OpenStack version: **6.4.0**
 
-
-- Local Machine:
-    - CPU: 8vCPU M1 ARM64;
-    - RAM: 16GB;
-    - Hard drive: 500GB;
-    - OS Version: Sonoma 14.2.1.
+3.  Local Machine:
+    - CPU: **8vCPU M1 ARM64**;
+    - RAM: **16GB**;
+    - Hard drive: **500GB**;
+    - OS Version: **Sonoma 14.2.1**.
 
 #### Execution time 
 We first consider the **overall slice intent execution time**, measured as the time from when a vertical requests an intent to the time when network instance is created at OSM. In this test, we fixed the number of virtual functions to 2. Then, 10 iterations have been performed and then the average value of the execution time has been evaluated. Fig. 1 shows that the **instantiation time** within OSM seems to be the predominant factor in the overall execution time, accounting for roughly 93%. Additionally, **onboarding descriptors** contribute approximately 6%, while the **translation time** is insignificantly small, less than 0.5 seconds.
