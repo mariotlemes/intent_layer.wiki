@@ -1,5 +1,5 @@
 ### General description
-We perform two tests for performance evaluation of intent layer. The first one considers the **impact of execution time of intent framework elements** (**translating**, **onboarding** and **instantiation**) and the second considers the **impact of number of virtual virtual functions** to be instantiated.
+We perform two tests for performance evaluation of intent layer. The first one considers the **impact of execution time of intent framework elements** (**translating**, **onboarding** and **instantiation**) and the second considers the **impact of number of virtual virtual functions**.
 
 #### Hardware used in tests
 
