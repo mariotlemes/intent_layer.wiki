@@ -1,34 +1,34 @@
-### General description
+## General description
 We perform two tests for performance evaluation of intent layer. The first one considers the **impact of execution time of intent framework elements** (**translating**, **onboarding** and **instantiation**) and the second considers the **impact of number of virtual virtual functions**.
 
-#### Hardware/software used in tests
+### 1. Hardware/software used in tests
 
-1.  `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
+* `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**;
     - OSM version: **15.0**.
 
-2.  `OpenStack` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
+* `OpenStack` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**
     - OpenStack version: **6.4.0**
 
-3.  `Local Machine`:
+* `Local Machine`:
     - CPU: **8vCPU M1 ARM64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Sonoma 14.2.1**.
 
-#### Execution time 
+### 2. Execution time 
 We first consider the **overall slice intent execution time**, measured as the time from when a vertical requests an intent to the time when network instance is created at OSM. In this test, we fixed the number of virtual functions to 2. Then, 10 iterations have been performed and then the average value of the execution time has been evaluated. Fig. 1 shows that the **instantiation time** within OSM seems to be the predominant factor in the overall execution time, accounting for roughly 93%. Additionally, **onboarding descriptors** contribute approximately 6%, while the **translation time** is insignificantly small, less than 0.5 seconds.
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png)
 
-#### Impact of number of Virtual Network Functions (VNFs)
+### 3. Impact of number of Virtual Network Functions (VNFs)
 
 We have generated 5 different NSDs characterized by an increasing number of VFs, ranging from
 2 to 6, to verify the **impact of number of VNFs**. For each case, 10 iterations have been performed and then the average value of the overall slice instantiation time has been evaluated. Fig. 2 indicates a linear increase in the overall instantiation time as the number of VFs (Virtual Functions) rises. This behavior primarily stems from the nature of OSM, which manages the sequential creation and configuration of the VNFDs (Virtual Network Function Descriptors) that form the NSD (Network Service Descriptor). OSM process these descriptors in the order of their appearance within the descriptor, leading to the observed correlation between the number of VFs and the instantiation time.
