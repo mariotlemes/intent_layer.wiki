@@ -13,7 +13,16 @@ We have generated 5 different NSDs characterized by an increasing number of VFs,
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/instantiation-time.png) 
 
-#### 3. Hardware/software used in tests
+#### 3. Impact of slice redeployment
+
+In case of service degradations, may be necessary the slice redeployment. As a preliminary implementation, our intent translator sends a Terminate command to OSM to stop execution of the slice and a Delete command to delete the network instance. After, it deploys the slice again considering the initial requirements (number of VFs) of the intent.  In this test, we fixed the number of virtual functions to 2. After the intent is instantiated, we started the slice redeployment task. Then, 10 iterations have been performed and then the average value of the execution time has been evaluated.
+
+![](https://github.com/mariotlemes/intent_layer/blob/master/plot/redeployment-time.png) 
+
+
+
+
+#### 4. Hardware/software used in tests
 
 * `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
