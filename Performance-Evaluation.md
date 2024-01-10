@@ -4,9 +4,7 @@ We perform two tests for performance evaluation of intent layer. The first one c
 #### 1. Execution time 
 We first consider the **overall slice intent execution time**, measured as the time from when a vertical requests an intent to the time when network instance is created at OSM. In this test, we fixed the number of virtual functions to 2. Then, 10 iterations have been performed and then the average value of the execution time has been evaluated.
 
-<div style="text-align:center;">
-<img src="https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png" width="60%" height="60%" >
-</div>
+<img src="https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png" width="80%" height="80%" >
 
 ![](https://github.com/mariotlemes/intent_layer/blob/master/plot/execution-time.png)
 
