@@ -1,5 +1,9 @@
 ### General description
-We perform two tests for performance evaluation of intent layer. The first one considers the **impact of execution time of intent framework elements** (**translating**, **onboarding** and **instantiation**) and the second considers the **impact of number of virtual virtual functions**.
+We perform the following tests for performance evaluation of intent layer:
+
+1. **Impact of execution time of intent framework elements** (**translating**, **onboarding** and **instantiation**);
+2. **Impact of number of virtual virtual functions**;
+3. **Impact of slice redeployment**.
 
 #### 1. Execution time 
 We first consider the **overall slice intent execution time**, measured as the time from when a vertical requests an intent to the time when network instance is created at OSM. In this test, we fixed the number of virtual functions to 2. Then, 10 iterations have been performed and then the average value of the execution time has been evaluated.
