@@ -15,6 +15,7 @@
 #### Section 3 - How to integrate
 
 * [Integrate OSM and Openstack](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-OSM-and-Openstack).
+* [Integrate OSM and ONOS](https://github.com/mariotlemes/intent_layer/wiki/How-to-integrate-OSM-and-ONOS)
 
 ###  **`Intent Layer`**
 * [Architecture](https://github.com/mariotlemes/intent_layer/wiki/Intent-Layer#architecture);
