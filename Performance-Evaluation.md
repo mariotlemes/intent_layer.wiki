@@ -42,7 +42,7 @@ In case of service degradations, may be necessary the **slice redeployment**. As
     - OpenStack version: **6.4.0**
 
 * `Local Machine`:
-    - CPU: **8vCPU M1 ARM64**;
+    - CPU: **10vCPU M1 ARM64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Sonoma 14.2.1**.
