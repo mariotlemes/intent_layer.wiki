@@ -3,7 +3,7 @@
 We perform the following performance evaluation of intent layer:
 
 1. **Impact of execution time of intent framework elements**;
-2. **Impact of number of virtual virtual functions**;
+2. **Impact of number of virtual network functions**;
 3. **Impact of slice redeployment**.
 
 #### 1. Execution time 
