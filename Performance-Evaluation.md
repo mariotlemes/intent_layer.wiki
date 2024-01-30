@@ -27,14 +27,14 @@ In case of service degradations, may be necessary the **slice redeployment**. As
 
 #### 4. Hardware/software used in tests
 
-* `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
+* `OSM` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-set-up-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
     - OS Version: **Ubuntu 22.04 jammy**;
     - OSM version: **15.0**.
 
-* `OpenStack` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-setup-the-GCP-infrastructure)):
+* `OpenStack` (Virtual Machine in [GCP](https://github.com/mariotlemes/intent_layer/wiki/How-to-set-up-the-GCP-infrastructure)):
     - CPU: **4vCPU AMD64**;
     - RAM: **16GB**;
     - Hard drive: **500GB**;
